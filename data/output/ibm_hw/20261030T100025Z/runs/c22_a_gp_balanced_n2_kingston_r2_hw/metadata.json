@@ -1,0 +1,94 @@
+{
+  "label": "c22_a_gp_balanced_n2_kingston_r2",
+  "campaign": 22,
+  "backend": "ibm_kingston",
+  "shots": 16384,
+  "mitigation": "trex",
+  "job_id": "dbi6li0hoj4c73b5ktd0",
+  "two_q_gate_count": 447,
+  "seed_transpiler": 13,
+  "transpiled_sha256": "3698f84e82ab302beb03869920a45471b3b1539a6030dbd8489c3dbb0f3fd1bc",
+  "physical_qubits": [
+    97,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    117,
+    118,
+    124,
+    125,
+    126,
+    129
+  ],
+  "round": 2,
+  "remaining_before": 355,
+  "wallclock_seconds": 14.0,
+  "operator_class": "a",
+  "dataset": "gp_balanced",
+  "n": 2,
+  "q": 2,
+  "q_frac": 2,
+  "R_red_fp": 1,
+  "load": "ucry",
+  "divider": "lookup",
+  "n_valid": 16,
+  "match_count": 16,
+  "sign_match": 16,
+  "mean_abs_error": 0.0,
+  "divzero_match": 16,
+  "decoded": [
+    [
+      1.0,
+      0.25,
+      1.0,
+      1.0
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.25,
+      -1.0
+    ],
+    [
+      1.0,
+      -0.25,
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      -0.25,
+      0.25,
+      0.25
+    ]
+  ],
+  "classical": [
+    [
+      1.0,
+      0.25,
+      1.0,
+      1.0
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.25,
+      -1.0
+    ],
+    [
+      1.0,
+      -0.25,
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      -0.25,
+      0.25,
+      0.25
+    ]
+  ]
+}

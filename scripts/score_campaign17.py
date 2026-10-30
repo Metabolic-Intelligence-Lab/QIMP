@@ -52,7 +52,7 @@ def main():
                       joint=sum(r["joint"] for r in rs), joint_null=sum(r["joint_null"] for r in rs),
                       pooled=tot, runs_above_null=above, P1_runs=p1,
                       per_run=[{kk: r[kk] for kk in ("label", "round", "flatfield", "argmax", "joint", "joint_q1", "excess_q1", "P1")} for r in rs])
-    json.dump(out, open(REPO / "paper/data_autonomous/campaign17_scores.json", "w"), indent=2)
+    json.dump(out, open(REPO / "paper/data_autonomous" / f"campaign{a.prefix.strip('c_')}_scores.json", "w"), indent=2)
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,68 @@
+{
+  "random4_n2": {
+    "two_q": 49,
+    "seed": 0,
+    "sha256": "eaa5056e166dfe8e73d7c99a1febd2208fa98ae769b589034ff2c2f14740a817",
+    "shots": 16384,
+    "layout": [
+      105,
+      117,
+      123,
+      124,
+      125,
+      126
+    ],
+    "dataset": "random4",
+    "n": 2,
+    "q": 2,
+    "divider": "none",
+    "load": "ucry",
+    "parametric": true
+  },
+  "random4_n3": {
+    "two_q": 198,
+    "seed": 9,
+    "sha256": "638c9ca525e808f23a7c88eccc0f2594c63b78c8832d12d310ecf26739efae79",
+    "shots": 65536,
+    "layout": [
+      105,
+      106,
+      117,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "dataset": "random4",
+    "n": 3,
+    "q": 2,
+    "divider": "none",
+    "load": "ucry",
+    "parametric": true
+  },
+  "blocks_n4": {
+    "two_q": 198,
+    "seed": 6,
+    "sha256": "1c951a86bf237e5ada52d418faaa1a8d48409fac78445afc7b3ac77e65d7eb8b",
+    "shots": 65536,
+    "layout": [
+      5,
+      107,
+      108,
+      109,
+      110,
+      111,
+      118,
+      128,
+      129,
+      148
+    ],
+    "dataset": "blocks",
+    "n": 4,
+    "q": 2,
+    "divider": "none",
+    "load": "ucry",
+    "parametric": true
+  }
+}

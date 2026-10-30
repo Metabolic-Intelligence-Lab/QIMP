@@ -1,0 +1,27 @@
+{
+  "random4_n3": {
+    "runs": 1,
+    "two_q": 573,
+    "n_valid": 64,
+    "null": 35,
+    "flatfield": 59,
+    "argmax": 55,
+    "joint": 64,
+    "joint_null": 9,
+    "pooled": 64,
+    "runs_above_null": 1,
+    "P1_runs": 1,
+    "per_run": [
+      {
+        "label": "c18x_drift_c17_random4_n3_r1",
+        "round": null,
+        "flatfield": 59,
+        "argmax": 55,
+        "joint": 64,
+        "joint_q1": 29,
+        "excess_q1": 0.12809843347907626,
+        "P1": true
+      }
+    ]
+  }
+}

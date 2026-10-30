@@ -14,7 +14,8 @@ REPO = Path(__file__).resolve().parents[1]
 
 def main() -> None:
     runs = collections.defaultdict(list)
-    for d in sorted(glob.glob(str(REPO / "data/output/ibm_hw/*/runs/c20_*_hw"))):
+    import argparse; ap = argparse.ArgumentParser(); ap.add_argument("--prefix", default="c20_"); prefix = ap.parse_args().prefix
+    for d in sorted(glob.glob(str(REPO / "data/output/ibm_hw/*/runs" / f"{prefix}*_hw"))):
         m = json.load(open(Path(d) / "metadata.json"))
         runs[m["label"].rsplit("_r", 1)[0]].append(m)
     sys.path.insert(0, str(REPO / "scripts")); sys.path.insert(0, str(REPO / "src"))

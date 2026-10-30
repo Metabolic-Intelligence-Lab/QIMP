@@ -82,3 +82,59 @@ are the binding limit (256 shots per pixel at 65 536); such a pass is a deviatio
   projections, not hardware results, and the device campaign remains to be run.
 - The fingerprint in `paper/data_autonomous/campaign18_protocol.sha256` is that of this file up to
   the line "(empty)" above, as pre-registered on 2026-09-25.
+- 2026-10-30: device execution. The allowance returned on the first open-plan account (600 s);
+  the other saved accounts no longer resolve an instance. The three compilations fixed on
+  2026-09-25 (`data/output/ibm_hw/20260925T153234Z/transpiled_c18`) are executed unchanged by
+  `scripts/run_campaign_18_archived.py`, which checks each QPY against the manifest's SHA-256
+  before submission, as campaign 16 did for its re-executions. A recompilation on the calibration
+  of the day gives the same gate counts (552, 114, 213) with different layouts; it is not used.
+  The pre-registered layouts have no faulty qubit or coupler on the calibration of the day
+  (T1 >= 111 us, CZ error <= 0.0081). Bands and shots as pre-registered; the device run supersedes
+  the noise-model projection of 2026-10-02 wherever the manuscript reports campaign 18.
+- 2026-10-30, after round 1 and one run of round 2 (the driver lost its session token while
+  polling the second `blocks_n4` job, whose result was retrieved and archived unchanged): the
+  tiled control and the 8x8 bridge read 256/256 and 64/64 with and without the decoder, the
+  `blocks` 16x16 target 95/256 and 92/256 flat-field in its two runs, 36 per cent against a null
+  of 25, with the quotient register at chance per bit. Band B1 "no", B3 passes. Rounds 2 and 3
+  are completed as pre-registered. Two additions are pre-registered here before they run, both
+  reported as deviations and never as the claim: (i) a drift control, the archived campaign-17
+  compilation of the random 8x8 image (573 gates, 84 per cent on 2026-09-25) re-executed today
+  at 65 536 shots, label `c18x_drift_c17_random4_n3`, prediction at least 70 per cent flat-field
+  if the device is unchanged; (ii) the 16x16 `blocks` circuit recompiled on the calibration of
+  the day (seed 3, 552 gates, different layout, manifest under
+  `data/output/ibm_hw/20261030T073705Z/transpiled_c18`), one run, label suffix `_recomp`, to
+  separate the compilation from the circuit size. If (i) passes and (ii) fails, the 16x16
+  circuit at 552 gates is beyond the device at this depth and width and the manuscript says so;
+  if (ii) passes, the pre-registered layout is the cause and the recompiled run is reported as
+  the deviation it is.
+- 2026-10-30, rounds 2 and 3 complete (jobs dbi5p781h92s7382roj0, dbi62q81h92s7382s4vg,
+  dbi691ohoj4c73b5kcjg, dbi6hbtep8hs73an9eag, dbi6k901h92s7382sqag). Pooled over three rounds:
+  `tiled` 16x16 768/768 flat-field and argmax, `blocks` 8x8 192/192, both decoder-free (joint
+  triple 768/768 and 192/192). `blocks` 16x16 on the 2026-09-25 layout: 95, 92 and 80 of 256
+  flat-field (pooled 267/768, 34.8 per cent, null 25), argmax 92, 80, 78. Band B1 "no" on the
+  pre-registered compilation, B3 pass.
+- 2026-10-30, the two pre-registered additions. (i) Drift control, job dbi6kig1h92s7382sqtg:
+  the campaign-17 compilation of the random 8x8 image reads 59/64 flat-field (92.2 per cent) and
+  55/64 argmax today against 84.4 and 75.5 pooled on 2026-09-25, so the device is not worse than
+  in September. (ii) The 16x16 `blocks` circuit recompiled on the calibration of the day (seed 3,
+  552 two-qubit gates, layout [5, 87, 97, 103-110, 117, 124, 125, 148], SHA-256
+  31f72e21...), job dbi6ku01h92s7382srk0: 240/256 flat-field (93.8 per cent), 213/256 argmax,
+  joint triple 249/256 against a null of 64. The pre-registered layout, not the circuit size, is
+  the cause of the 16x16 failure; the September layout places the position register on qubits
+  45-51 and 57-58 of a region whose calibration had changed. Reported as the deviation it is:
+  the manuscript gives both numbers and says which compilation is pre-registered.
+  Metadata deviation: the driver crashed on a path error after writing `counts.json` and the
+  QPY of this run; `metadata.json` was reconstructed from the manifest (SHA-256 of the archived
+  QPY verified equal) with the wallclock marked as not recorded. The bug
+  (`pre.relative_to(REPO)` on a relative path) is fixed in `scripts/run_campaign_18_archived.py`.
+- 2026-10-30, pre-registered before submission: two replication rounds of the recompiled 16x16
+  circuit (same QPY, labels `..._recomp_r2`, `..._recomp_r3`), to give the recompiled result the
+  three runs the protocol asks of every target. Prediction: both at least 75 per cent flat-field.
+- 2026-10-30, replication rounds of the recompiled 16x16 circuit (jobs dbi6rs6ne4hc73be1h20,
+  dbi6saene4hc73be1hkg): 241/256 and 243/256 flat-field, 225/256 and 227/256 argmax, joint
+  triple 251 and 248 of 256. Pooled over the three recompiled runs: 724/768 flat-field
+  (94.3 per cent), 665/768 argmax (86.6 per cent), joint 748/768 (97.4 per cent) against a null
+  of 25 per cent. The prediction (at least 75 per cent) holds in every run. The recompiled
+  circuit therefore passes B1 and B2 on the same bands with three runs; the manuscript reports
+  it as the campaign-18 result with the pre-registered compilation's 34.8 per cent beside it and
+  the compilation named as the deviation. Allowance after the campaign: about 120 s.

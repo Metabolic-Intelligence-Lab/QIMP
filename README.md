@@ -23,7 +23,7 @@ below.
 ## Paper
 
 *Autonomous Ratiometric Image Processing on a Superconducting Quantum
-Processor* (G. Maulucci, 2026, submitted). The tag `v2-submission` pins the
+Processor* (G. Maulucci, 2026, submitted). The tag `v3-submission` pins the
 code, the derived data and the hardware outputs reported in the manuscript.
 The manuscript itself is not in the repository.
 
@@ -182,7 +182,7 @@ If you use this library, please cite:
 
 > Maulucci, G. (2026). *Autonomous Ratiometric Image Processing on a
 > Superconducting Quantum Processor*. Submitted. Repository:
-> https://github.com/Metabolic-Intelligence-Lab/QIMP, tag `v2-submission`.
+> https://github.com/Metabolic-Intelligence-Lab/QIMP, tag `v3-submission`.
 
 > Maulucci, G. *qimp-mi: a tested, size-parametric Python library for quantum
 > image processing on Qiskit*. Submitted to SoftwareX.

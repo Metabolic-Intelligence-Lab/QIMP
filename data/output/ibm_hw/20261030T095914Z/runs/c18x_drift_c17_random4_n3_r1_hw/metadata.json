@@ -1,0 +1,18 @@
+{
+  "dataset": "random4",
+  "n": 3,
+  "q": 2,
+  "divider": "lookup",
+  "load": "ucry",
+  "backend": "ibm_kingston",
+  "label": "c18x_drift_c17_random4_n3_r1",
+  "campaign": 16,
+  "source_run": "c17_random4_n3_lookup_kingston_r1_hw",
+  "source_job_id": "dar8ld2hcrkc73dr9tk0",
+  "job_id": "dbi6kig1h92s7382sqtg",
+  "shots": 65536,
+  "mitigation": "trex",
+  "two_q_gate_count": 573,
+  "wallclock_seconds": 42.4,
+  "remaining_before": 408
+}

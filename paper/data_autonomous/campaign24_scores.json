@@ -1,0 +1,41 @@
+{
+ "blocks_n4": {
+  "runs": 2,
+  "two_q": 198,
+  "argmax": 508,
+  "flatfield": 511,
+  "pooled": 512,
+  "autonomous_flatfield": 507,
+  "autonomous_pooled": 1024,
+  "jobs": [
+   "dbi6ntlep8hs73an9of0",
+   "dbi6osene4hc73be1ctg"
+  ]
+ },
+ "random4_n2": {
+  "runs": 2,
+  "two_q": 49,
+  "argmax": 32,
+  "flatfield": 32,
+  "pooled": 32,
+  "autonomous_flatfield": 32,
+  "autonomous_pooled": 32,
+  "jobs": [
+   "dbi6nfdep8hs73an9nq0",
+   "dbi6og6ne4hc73be1cf0"
+  ]
+ },
+ "random4_n3": {
+  "runs": 2,
+  "two_q": 198,
+  "argmax": 128,
+  "flatfield": 128,
+  "pooled": 128,
+  "autonomous_flatfield": 162,
+  "autonomous_pooled": 192,
+  "jobs": [
+   "dbi6nmdep8hs73an9o5g",
+   "dbi6ojohoj4c73b5l1pg"
+  ]
+ }
+}

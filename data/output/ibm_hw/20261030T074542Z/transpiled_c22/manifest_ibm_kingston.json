@@ -1,0 +1,31 @@
+{
+  "a_gp_balanced_n2": {
+    "two_q": 447,
+    "seed": 13,
+    "sha256": "3698f84e82ab302beb03869920a45471b3b1539a6030dbd8489c3dbb0f3fd1bc",
+    "shots": 16384,
+    "layout": [
+      97,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      117,
+      118,
+      124,
+      125,
+      126,
+      129
+    ],
+    "operator_class": "a",
+    "dataset": "gp_balanced",
+    "n": 2,
+    "q": 2,
+    "q_frac": 2,
+    "R_red_fp": 1,
+    "load": "ucry",
+    "divider": "lookup"
+  }
+}

@@ -63,3 +63,16 @@
 | `c20_c_canonical_shared_n2_kingston` | canonical_shared ($n{=}2$, $q{=}2$), Class C | lookup map | ucry | ibm_kingston | TREX | 16384 | 393 | 3 | 2026-09-26/27 | dasgnbtvr3kc73ek4670, dasgnhlvr3kc73ek46e0, dasgpfrg95ks73efhsu0 |
 | `c20_c_fourvalue_n1_kingston` | fourvalue ($n{=}1$, $q{=}2$), Class C | lookup map | ucry | ibm_kingston | TREX | 4096 | 308 | 2 | 2026-09-26/27 | dasgo1lvr3kc73ek4770, dasgo33g95ks73efhrh0 |
 | `c20_c_random4_n2_kingston` | random4 ($n{=}2$, $q{=}2$), Class C | lookup map | ucry | ibm_kingston | TREX | 16384 | 403 | 2 | 2026-09-26/27 | dasgnlahcrkc73dsr5a0, dasgnmdvr3kc73ek46pg |
+| `c18_blocks_n3_lookup_kingston` | blocks ($n{=}3$, $q{=}2$) | lookup | ucry | ibm_kingston | TREX | 65536 | 213 | 3 | 2026-10-30 | dbi52fene4hc73bdv8p0, dbi62q81h92s7382s4vg, dbi6k901h92s7382sqag |
+| `c18_blocks_n4_lookup_kingston` | blocks ($n{=}4$, $q{=}2$) | lookup | ucry | ibm_kingston | TREX | 65536 | 552 | 3 | 2026-10-30 | dbi4jh5ep8hs73an74j0, dbi555ohoj4c73b5j270, dbi691ohoj4c73b5kcjg |
+| `c18_tiled_n4_lookup_kingston` | tiled ($n{=}4$, $q{=}2$) | lookup | ucry | ibm_kingston | TREX | 65536 | 114 | 3 | 2026-10-30 | dbi4mhene4hc73bdurcg, dbi5p781h92s7382roj0, dbi6hbtep8hs73an9eag |
+| `c18x_drift_c17_random4_n3` | random4 ($n{=}3$, $q{=}2$) | lookup | ucry | ibm_kingston | TREX | 65536 | 573 | 1 | 2026-10-30 | dbi6kig1h92s7382sqtg |
+| `c18_blocks_n4_lookup_kingston_recomp` | blocks ($n{=}4$, $q{=}2$) | lookup | ucry | ibm_kingston | TREX | 65536 | 552 | 3 | 2026-10-30 | dbi6ku01h92s7382srk0, dbi6rs6ne4hc73be1h20, dbi6saene4hc73be1hkg |
+| `c22_a_gp_balanced_n2_kingston` | gp_balanced ($n{=}2$, $q{=}2$), Class A | lookup map | ucry | ibm_kingston | TREX | 16384 | 447 | 3 | 2026-10-30 | dbi6leghoj4c73b5kt6g, dbi6li0hoj4c73b5ktd0, dbi6llg1h92s7382stb0 |
+| `c21_fourvalue_q3_n2_kingston` | fourvalue_q3 ($n{=}2$, $q{=}3$) | lookup | ucry | ibm_kingston | TREX | 16384 | 691 | 3 | 2026-10-30 | dbi6lsghoj4c73b5ktv0, dbi6m76ne4hc73be19cg, dbi6mmune4hc73be1a10 |
+| `c21_random4_n2_kingston` | random4 ($n{=}2$, $q{=}3$) | lookup | ucry | ibm_kingston | TREX | 16384 | 861 | 3 | 2026-10-30 | dbi6m3mne4hc73be1980, dbi6mjghoj4c73b5kutg, dbi6n55ep8hs73an9nag |
+| `c24_blocks_n4_kingston` | blocks ($n{=}4$, $q{=}2$), parametric load | none | ucry | ibm_kingston | TREX | 65536 | 198 | 2 | 2026-10-30 | dbi6ntlep8hs73an9of0, dbi6osene4hc73be1ctg |
+| `c24_random4_n2_kingston` | random4 ($n{=}2$, $q{=}2$), parametric load | none | ucry | ibm_kingston | TREX | 16384 | 49 | 2 | 2026-10-30 | dbi6nfdep8hs73an9nq0, dbi6og6ne4hc73be1cf0 |
+| `c24_random4_n3_kingston` | random4 ($n{=}3$, $q{=}2$), parametric load | none | ucry | ibm_kingston | TREX | 65536 | 198 | 2 | 2026-10-30 | dbi6nmdep8hs73an9o5g, dbi6ojohoj4c73b5l1pg |
+| `c23_adder16_nodd_kingston` | 16-bit Cuccaro adder ($q{=}16$, basis-state operands) | none | none | ibm_kingston | TREX | 4096 | 344 | 4 | 2026-10-30 | dbi6p5lep8hs73an9q00, dbi6pd8hoj4c73b5l2rg, dbi6pp81h92s7382t3a0, dbi6q8tep8hs73an9rd0 |
+| `c23_adder16_xy4_kingston` | 16-bit Cuccaro adder ($q{=}16$, basis-state operands) | none | none | ibm_kingston | TREX + XY4 | 4096 | 344 | 4 | 2026-10-30 | dbi6pao1h92s7382t2l0, dbi6pm81h92s7382t350, dbi6q3ohoj4c73b5l3m0, dbi6qf01h92s7382t480 |

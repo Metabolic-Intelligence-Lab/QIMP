@@ -1,0 +1,197 @@
+{
+  "label": "c24_random4_n3_kingston_r2",
+  "campaign": 24,
+  "backend": "ibm_kingston",
+  "shots": 65536,
+  "mitigation": "trex",
+  "job_id": "dbi6ojohoj4c73b5l1pg",
+  "two_q_gate_count": 198,
+  "seed_transpiler": 9,
+  "transpiled_sha256": "638c9ca525e808f23a7c88eccc0f2594c63b78c8832d12d310ecf26739efae79",
+  "physical_qubits": [
+    105,
+    106,
+    117,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "round": 2,
+  "remaining_before": 240,
+  "wallclock_seconds": 33.6,
+  "dataset": "random4",
+  "n": 3,
+  "q": 2,
+  "divider": "none",
+  "load": "ucry",
+  "parametric": true,
+  "quotient_image": [
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      3,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "valid": [
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  "argmax_correct": 64,
+  "flatfield_correct": 64,
+  "n_valid": 64
+}

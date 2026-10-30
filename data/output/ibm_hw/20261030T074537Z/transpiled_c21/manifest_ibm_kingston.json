@@ -1,0 +1,56 @@
+{
+  "fourvalue_q3_n2": {
+    "two_q": 691,
+    "seed": 6,
+    "sha256": "08b41d8d9f33f77ad8ab2d98f774fdbf138f7eceb3c261c4fe1cf9dbb59972d6",
+    "shots": 16384,
+    "layout": [
+      5,
+      91,
+      98,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      118,
+      128,
+      129,
+      130,
+      148
+    ],
+    "dataset": "fourvalue_q3",
+    "n": 2,
+    "q": 3,
+    "divider": "lookup",
+    "load": "ucry"
+  },
+  "random4_n2": {
+    "two_q": 861,
+    "seed": 15,
+    "sha256": "38ca1a54f83dcbcae1090feafda8f4c735513e8dca7d5ac7a631cfd249191f67",
+    "shots": 16384,
+    "layout": [
+      97,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      117,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "dataset": "random4",
+    "n": 2,
+    "q": 3,
+    "divider": "lookup",
+    "load": "ucry"
+  }
+}
