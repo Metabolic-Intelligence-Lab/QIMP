@@ -9,6 +9,12 @@ encodings, geometric, chromatic and arithmetic operations, quantum Hadamard
 edge detection (QHED), variational classification of encoded images, and
 figures of merit.
 
+**In brief.** Quantum computers store information differently from ordinary
+ones, so even loading a picture into one is a research problem. QIMP provides
+ready-made building blocks to load an image, transform it and read it back, on
+a simulator or on real IBM quantum hardware. To try it, go to
+[Quick start](#quick-start).
+
 Designed and developed by G. Maulucci (Metabolic Intelligence Lab, Università
 Cattolica del Sacro Cuore). The standard QIMP circuits it covers are also
 surveyed in C. Dolciami, "A quantum circuit library for image processing",
